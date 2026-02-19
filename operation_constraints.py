@@ -1,0 +1,1 @@
+#Acá van a ir las restricciones de operacion del modelo
